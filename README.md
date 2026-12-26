@@ -1,5 +1,17 @@
-# Email Agent
-triage -> drafter <-> reviewer -> **human approval** -> send
+# AI Email Triage and Reply Assistant for Gmail and Outlook
+
+An open-source, human-reviewed email assistant that triages unread Gmail and
+Outlook messages, drafts and reviews replies with an AI model, and waits for
+your approval before sending. Built with Python, FastAPI, LangGraph,
+PostgreSQL, and Streamlit.
+
+## Features
+
+- Classifies unread inbox messages as support, sales, personal, spam, or other.
+- Creates concise reply drafts and reviews them for tone and unsupported claims.
+- Lets a person review, edit, approve, or reject each draft in a Streamlit dashboard.
+- Connects to Gmail and Outlook; replies are sent only after approval.
+- Provides a FastAPI backend, PostgreSQL persistence, and a Docker-based setup.
 
 ## Architecture
 

@@ -10,8 +10,8 @@ load_dotenv(Path(__file__).with_name(".env"))
 API_URL = os.getenv("EMAIL_AGENT_API_URL", "http://localhost:8000").rstrip("/")
 API_KEY = os.getenv("API_KEY", "").strip()
 
-st.set_page_config(page_title="Email Agent", layout="wide")
-st.title("Email Agent")
+st.set_page_config(page_title="AI Email Triage and Reply Assistant", layout="wide")
+st.title("AI Email Triage and Reply Assistant")
 st.caption("Review AI-generated email drafts. Nothing is sent until you approve it.")
 
 with st.sidebar:
