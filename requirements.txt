@@ -1,0 +1,15 @@
+fastapi>=0.115,<1
+uvicorn[standard]
+pydantic-settings>=2
+python-dotenv
+httpx
+sqlalchemy>=2,<3
+alembic
+psycopg[binary,pool]>=3.2
+langgraph>=1,<2
+langgraph-checkpoint-postgres>=3,<4
+langchain>=1,<2
+langchain-openai
+langchain-anthropic
+langchain-google-genai
+google-auth-oauthlib
